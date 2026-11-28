@@ -1,0 +1,1283 @@
+races:
+  Elf:
+    name: Elfo
+    color: '&2'
+    family: Elf
+    icon: BOW
+    power: DASH
+    hearts: 0.5
+    passives:
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a🦘 Pulo III'
+    desv:
+    - '&8 ▸ &c❤- Vida máxima reduzida em 2 corações'
+  SuperiorElf:
+    name: Elfo Superior
+    color: '&2'
+    family: Elf
+    icon: BOW
+    power: DASH
+    hearts: 1.0
+    passives:
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a&e☀ &a🦘 Pulo IV'
+    - '&8 ▸ &a🍀 Sorte I'
+    - '&8 ▸ &a❤+ Vida máxima aumentada em 2 corações'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo III'
+    desv: []
+  GrandmasterElf:
+    name: Elfo Mestre
+    color: '&2'
+    family: Elf
+    icon: BOW
+    power: DASH
+    hearts: 1.5
+    passives:
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a🦘 Pulo III'
+    - '&8 ▸ &a🍀 Sorte I'
+    - '&8 ▸ &a❤+ Vida máxima aumentada em 10 corações'
+    - '&8 ▸ &a🛡️ Armadura +5 (aumenta 0,1 por nível)'
+    desv: []
+  Human:
+    name: Humano
+    color: '&c'
+    family: Human
+    icon: IRON_SWORD
+    power: SHOCKWAVE
+    hearts: 1
+    passives:
+    - resistance:0
+    vant: []
+    desv: []
+  HighHuman:
+    name: Alto Humano
+    color: '&c'
+    family: Human
+    icon: IRON_SWORD
+    power: SHOCKWAVE
+    hearts: 2
+    passives:
+    - resistance:0
+    vant: []
+    desv: []
+  Dwarf:
+    name: Anão
+    color: '&7'
+    family: Dwarf
+    icon: IRON_PICKAXE
+    power: SHOCKWAVE
+    hearts: 1
+    passives:
+    - haste:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a⚡ Pressa III'
+    - '&8 ▸ &a❤+ Ganha 4 corações extras'
+    desv:
+    - '&8 ▸ &c🐌 Lentidão I'
+  MasterDwarf:
+    name: Anão Mestre
+    color: '&7'
+    family: Dwarf
+    icon: IRON_PICKAXE
+    power: SHOCKWAVE
+    hearts: 2
+    passives:
+    - haste:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a⚡ Pressa IV'
+    - '&8 ▸ &a❤+ Ganha 4 corações extras'
+    desv: []
+  Whelp:
+    name: Filhote de Lobo
+    color: '&7'
+    family: Whelp
+    icon: BONE
+    power: BITE
+    hearts: 1
+    passives:
+    - speed:0
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a&b☾ &a💪 Força I'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a❤+ Vida máxima +1 coração'
+    desv: []
+  Werewolf:
+    name: Lobisomem
+    color: '&c'
+    family: Whelp
+    icon: BONE
+    power: BITE
+    hearts: 2
+    passives:
+    - speed:0
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a❤+ Vida máxima +2 corações'
+    - '&8 ▸ &a&b☾ &a💪 Força I'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    desv: []
+  AlphaWerewolf:
+    name: Lobisomem Alfa
+    color: '&c'
+    family: Whelp
+    icon: BONE
+    power: BITE
+    hearts: 3
+    passives:
+    - speed:0
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💨 Velocidade II'
+    - '&8 ▸ &a&e☀ &a❤+ Vida máxima +4 corações'
+    - '&8 ▸ &a&b☾ &a💪 Força III'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade III'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo II'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a❤+ Vida máxima +2 corações'
+    desv: []
+  Dhampir:
+    name: Dhampiro
+    color: '&c'
+    family: Dhampir
+    icon: REDSTONE
+    power: BITE
+    hearts: 1
+    passives:
+    - N:speed:1
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a&b☾ &a💨 Velocidade I'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo I'
+    - '&8 ▸ &a&b☾ &a💪 Força I'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a❤+ Vida máxima +2 corações'
+    desv:
+    - '&8 ▸ &c&e☀ &c🐌 Lentidão I'
+    - '&8 ▸ &c&e☀ &c💔 Fraqueza I'
+    - '&8 ▸ &c&e☀ &c❤- Vida reduzida em 2 corações'
+  VampireFledgling:
+    name: Vampiro Novato
+    color: '&c'
+    family: Dhampir
+    icon: REDSTONE
+    power: BITE
+    hearts: 2
+    passives:
+    - N:speed:1
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💪 Força I'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade I'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade II'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo I'
+    - '&8 ▸ &a&b☾ &a💪 Força II'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a❤+ Vida máxima +2 corações'
+    desv:
+    - '&8 ▸ &c&e☀ &c❤- Vida reduzida em 1 coração'
+  Dracula:
+    name: Rei Vampiro
+    color: '&c'
+    family: Dhampir
+    icon: REDSTONE
+    power: BITE
+    hearts: 3
+    passives:
+    - N:speed:1
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💪 Força II'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade II'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade III'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo II'
+    - '&8 ▸ &a&b☾ &a💪 Força III'
+    - '&8 ▸ &a&b☾ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a❤+ Vida máxima +2 corações'
+    desv:
+    - '&8 ▸ &c&e☀ &c❤- Vida reduzida em 1 coração'
+  Demon:
+    name: Demônio
+    color: '&4'
+    family: Demon
+    icon: BLAZE_POWDER
+    power: FIREBALL
+    hearts: 1
+    passives:
+    - fire_resistance:0
+    - strength:0
+    vant:
+    - '&8 ▸ &a🦺 Armadura II'
+    - '&8 ▸ &a&b☾ &a🔥 Resistência ao fogo I'
+    - '&8 ▸ &a&b☾ &a🏔 Resistência a repulsão II'
+    desv:
+    - '&8 ▸ &c&e☀ &c🎲 Azar I'
+    - '&8 ▸ &c&e☀ &c🍂 Fraqueza I'
+  Angel:
+    name: Anjo
+    color: '&6'
+    family: Angel
+    icon: FEATHER
+    power: HEAL
+    hearts: 1
+    passives:
+    - slow_falling:0
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a&e☀ &a🏅 Herói da aldeia I'
+    - '&8 ▸ &a&e☀ &a🍖 Saturação I'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade II'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade I'
+    desv:
+    - '&8 ▸ &c&b☾ &c🎲 Azar I'
+  Slime:
+    name: Slime
+    color: '&2'
+    family: Slime
+    icon: SLIME_BALL
+    power: GUST
+    hearts: 1
+    passives:
+    - jump_boost:2
+    vant:
+    - '&8 ▸ &a💖 Regeneração II'
+    - '&8 ▸ &a🦘 Pulo II'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 5 corações'
+  MagmaCube:
+    name: Cubo de Magma
+    color: '&2'
+    family: Slime
+    icon: SLIME_BALL
+    power: GUST
+    hearts: 2
+    passives:
+    - jump_boost:2
+    vant:
+    - '&8 ▸ &a💖 Regeneração III'
+    - '&8 ▸ &a🦘 Pulo III'
+    - '&8 ▸ &a🔥 Resistência ao fogo I'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  Merfolk:
+    name: Sereiano
+    color: '&b'
+    family: Merfolk
+    icon: NAUTILUS_SHELL
+    power: TIDAL
+    hearts: 1
+    passives:
+    - water_breathing:0
+    - dolphins_grace:0
+    vant:
+    - '&8 ▸ &a🐬 Graça dos golfinhos I'
+    - '&8 ▸ &a🔱 Poder do conduíte I'
+    - '&8 ▸ &a🌊 Respiração aquática III'
+    desv: []
+  Naga:
+    name: Naga
+    color: '&4'
+    family: Merfolk
+    icon: NAUTILUS_SHELL
+    power: TIDAL
+    hearts: 2
+    passives:
+    - water_breathing:0
+    - dolphins_grace:0
+    vant:
+    - '&8 ▸ &a🐬 Graça dos golfinhos III'
+    - '&8 ▸ &a🔱 Poder do conduíte III'
+    - '&8 ▸ &a🌊 Respiração aquática III'
+    - '&8 ▸ &a💪 Força II'
+    desv: []
+  Waspling:
+    name: Vespinha
+    color: '&e'
+    family: Waspling
+    icon: HONEYCOMB
+    power: TOXIC
+    hearts: 0.5
+    passives:
+    - speed:1
+    - slow_falling:0
+    vant:
+    - '&8 ▸ &a🪂 Queda lenta I'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade I'
+    desv:
+    - '&8 ▸ &c❤- 2 corações a menos'
+    - '&8 ▸ &c&b☾ &c🐌 Lentidão I'
+  Dragonborn:
+    name: Sangue de Dragão
+    color: '&8'
+    family: Dragonborn
+    icon: DRAGON_BREATH
+    power: FIREBALL
+    hearts: 1.5
+    passives:
+    - fire_resistance:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a&e☀ &a🔥 Resistência ao fogo I'
+    - '&8 ▸ &a&e☀ &a💪 Força I'
+    - '&8 ▸ &a&e☀ &a⚔ Velocidade de ataque I'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade I'
+    - '&8 ▸ &a❤+ Ganha 1 coração extra'
+    desv:
+    - '&8 ▸ &c&b☾ &c🍂 Fraqueza I'
+    - '&8 ▸ &c&b☾ &c🐌 Lentidão I'
+  Gremlin:
+    name: Gremlin
+    color: '&7'
+    family: Gremlin
+    icon: GUNPOWDER
+    power: STEALTH
+    hearts: 0.5
+    passives:
+    - speed:1
+    - haste:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💨 Velocidade I'
+    - '&8 ▸ &a&e☀ &a🍀 Sorte II'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade II'
+    - '&8 ▸ &a&b☾ &a🍀 Sorte IV'
+    desv: []
+  Goblin:
+    name: Goblin
+    color: '&3'
+    family: Gremlin
+    icon: GUNPOWDER
+    power: STEALTH
+    hearts: 1.0
+    passives:
+    - speed:1
+    - haste:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a⚔ Velocidade de ataque IV'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  Golem:
+    name: Golem
+    color: '&8'
+    family: Golem
+    icon: IRON_BLOCK
+    power: SHOCKWAVE
+    hearts: 2
+    passives:
+    - resistance:1
+    - slowness:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💪 Força I'
+    - '&8 ▸ &a❤+ 2 corações extras'
+    - '&8 ▸ &a&b☾ &a💪 Força II'
+    desv:
+    - '&8 ▸ &c🐌 Lentidão III'
+    - '&8 ▸ &c&e☀ &c🎲 Azar I'
+    - '&8 ▸ &c&b☾ &c🎲 Azar II'
+  Sentinel:
+    name: Sentinela
+    color: '&3'
+    family: Golem
+    icon: IRON_BLOCK
+    power: SHOCKWAVE
+    hearts: 4
+    passives:
+    - resistance:1
+    - slowness:0
+    vant:
+    - '&8 ▸ &a💪 Força III'
+    - '&8 ▸ &a❤+ 10 corações extras'
+    - '&8 ▸ &a🏔 Resistência a repulsão II'
+    desv:
+    - '&8 ▸ &c🐌 Lentidão I'
+    - '&8 ▸ &c☠️ Mau presságio I'
+    - '&8 ▸ &c🎲 Azar I'
+  Kobold:
+    name: Kobold
+    color: '&c'
+    family: Kobold
+    icon: FLINT
+    power: DASH
+    hearts: 0.5
+    passives:
+    - haste:0
+    - speed:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade III'
+    - '&8 ▸ &a🌕 Visão noturna'
+    - '&8 ▸ &a&b☾ &a🍀 Sorte I'
+    - '&8 ▸ &a&b☾ &a🔥 Resistência ao fogo I'
+    desv:
+    - '&8 ▸ &c&e☀ &c🍂 Fraqueza I'
+    - '&8 ▸ &c❤- Vida reduzida em 4 corações'
+    - '&8 ▸ &c&e☀ &c🎲 Azar I'
+  Kitten:
+    name: Gatinho
+    color: '&8'
+    family: Kitten
+    icon: STRING
+    power: STEALTH
+    hearts: 0.5
+    passives:
+    - night_vision:0
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a&b☾ &a🦘 Pulo I'
+    desv:
+    - '&8 ▸ &c&e☀ &c🐌 Lentidão I'
+    - '&8 ▸ &c❤- Vida máxima reduzida em 2 corações'
+  Cat:
+    name: Gato
+    color: '&8'
+    family: Kitten
+    icon: STRING
+    power: STEALTH
+    hearts: 1.0
+    passives:
+    - night_vision:0
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a🦘 Pulo I'
+    - '&8 ▸ &a⚔ +1,5 de dano causado'
+    desv: []
+  Sphinx:
+    name: Esfinge
+    color: '&8'
+    family: Kitten
+    icon: STRING
+    power: STEALTH
+    hearts: 1.5
+    passives:
+    - night_vision:0
+    - speed:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a🦘 Pulo I'
+    - '&8 ▸ &a⚔ +4 de dano causado - perto de areia'
+    - '&8 ▸ &a❤+ 2 corações extras'
+    desv: []
+  Caterpillar:
+    name: Lagarta
+    color: '&2'
+    family: Caterpillar
+    icon: LIME_DYE
+    power: VINES
+    hearts: 0.5
+    passives:
+    - regeneration:0
+    vant: []
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2,5 corações'
+  Chrysalis:
+    name: Crisálida
+    color: '&2'
+    family: Caterpillar
+    icon: LIME_DYE
+    power: VINES
+    hearts: 1.0
+    passives:
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a💛 Absorção II'
+    - '&8 ▸ &a💖 Regeneração I'
+    desv:
+    - '&8 ▸ &c🍂 Fraqueza I'
+  GreaterButterfly:
+    name: Grande Borboleta
+    color: '&2'
+    family: Caterpillar
+    icon: LIME_DYE
+    power: VINES
+    hearts: 1.5
+    passives:
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a💛 Absorção II'
+    - '&8 ▸ &a💖 Regeneração II'
+    desv: []
+  Cub:
+    name: Filhote de Urso
+    color: '&6'
+    family: Cub
+    icon: HONEY_BOTTLE
+    power: ROAR
+    hearts: 1.5
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força I'
+    - '&8 ▸ &a🦺 Armadura II'
+    desv: []
+  Scout:
+    name: Batedor
+    color: '&6'
+    family: Cub
+    icon: HONEY_BOTTLE
+    power: ROAR
+    hearts: 3.0
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força I'
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a🦺 Armadura III'
+    desv: []
+  Bear:
+    name: Urso
+    color: '&6'
+    family: Cub
+    icon: HONEY_BOTTLE
+    power: ROAR
+    hearts: 4.5
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a&e☀ &a💨 Velocidade II'
+    - '&8 ▸ &a🦺 Armadura IV - aumenta 0,2 por nível'
+    - '&8 ▸ &a&b☾ &a💨 Velocidade I'
+    desv: []
+  LesserApotamkin:
+    name: Apotamkin Menor
+    color: '&b'
+    family: LesserApotamkin
+    icon: HEART_OF_THE_SEA
+    power: TIDAL
+    hearts: 1
+    passives:
+    - water_breathing:0
+    - dolphins_grace:1
+    vant:
+    - '&8 ▸ &a🌊 Respiração aquática I'
+    - '&8 ▸ &a🐬 Graça dos golfinhos I'
+    desv: []
+  Apotamkin:
+    name: Apotamkin
+    color: '&b'
+    family: LesserApotamkin
+    icon: HEART_OF_THE_SEA
+    power: TIDAL
+    hearts: 2
+    passives:
+    - water_breathing:0
+    - dolphins_grace:1
+    vant:
+    - '&8 ▸ &a🌊 Respiração aquática II'
+    - '&8 ▸ &a🐬 Graça dos golfinhos II'
+    - '&8 ▸ &a💪 Força I - perto da água'
+    desv: []
+  GreaterApotamkin:
+    name: Apotamkin Maior
+    color: '&b'
+    family: LesserApotamkin
+    icon: HEART_OF_THE_SEA
+    power: TIDAL
+    hearts: 3
+    passives:
+    - water_breathing:0
+    - dolphins_grace:1
+    vant:
+    - '&8 ▸ &a🌊 Respiração aquática II'
+    - '&8 ▸ &a🐬 Graça dos golfinhos II'
+    - '&8 ▸ &a🔱 Poder do conduíte II'
+    - '&8 ▸ &a💪 Força IV - perto da água'
+    desv: []
+  DyingHuman:
+    name: Humano Moribundo
+    color: '&c'
+    family: DyingHuman
+    icon: WITHER_SKELETON_SKULL
+    power: LIGHTNING
+    hearts: 1
+    passives:
+    - N:strength:1
+    - N:night_vision:0
+    vant: []
+    desv:
+    - '&8 ▸ &c💔 Fraqueza I'
+    - '&8 ▸ &c🍴 Fome I'
+    - '&8 ▸ &c🐌 Lentidão I'
+  Skeleton:
+    name: Esqueleto
+    color: '&c'
+    family: DyingHuman
+    icon: WITHER_SKELETON_SKULL
+    power: LIGHTNING
+    hearts: 2
+    passives:
+    - N:strength:1
+    - N:night_vision:0
+    vant: []
+    desv:
+    - '&8 ▸ &c💔 Fraqueza I'
+    - '&8 ▸ &c&e☀ &c☠️ Veneno se estiver sob o sol'
+  Lich:
+    name: Lich
+    color: '&c'
+    family: DyingHuman
+    icon: WITHER_SKELETON_SKULL
+    power: LIGHTNING
+    hearts: 3
+    passives:
+    - N:strength:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração I'
+    - '&8 ▸ &a❤+ 10 corações extras'
+    desv: []
+  InfectedHuman:
+    name: Humano Infectado
+    color: '&7'
+    family: InfectedHuman
+    icon: ROTTEN_FLESH
+    power: TOXIC
+    hearts: 1.5
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força I'
+    desv:
+    - '&8 ▸ &c🍴 Fome II'
+  Zombie:
+    name: Zumbi
+    color: '&4'
+    family: InfectedHuman
+    icon: ROTTEN_FLESH
+    power: TOXIC
+    hearts: 3.0
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a💪 Força III'
+    desv:
+    - '&8 ▸ &c🍴 Fome II'
+  UndeadLord:
+    name: Senhor dos Mortos
+    color: '&c'
+    family: InfectedHuman
+    icon: ROTTEN_FLESH
+    power: TOXIC
+    hearts: 4.5
+    passives:
+    - strength:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a🍖 Saturação I'
+    - '&8 ▸ &a💖 Regeneração I'
+    - '&8 ▸ &a💪 Força III'
+    - '&8 ▸ &a💨 Velocidade I'
+    desv: []
+  LesserFairy:
+    name: Fada Menor
+    color: '&6'
+    family: LesserFairy
+    icon: GLOWSTONE_DUST
+    power: HEAL
+    hearts: 0.5
+    passives:
+    - slow_falling:0
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🪂 Queda lenta I'
+    - '&8 ▸ &a💨 Velocidade II'
+    desv: []
+  Fairy:
+    name: Fada
+    color: '&6'
+    family: LesserFairy
+    icon: GLOWSTONE_DUST
+    power: HEAL
+    hearts: 1.0
+    passives:
+    - slow_falling:0
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🪂 Queda lenta I'
+    - '&8 ▸ &a🍀 Sorte I'
+    - '&8 ▸ &a💨 Velocidade III'
+    desv: []
+  Pixie:
+    name: Pixie
+    color: '&6'
+    family: LesserFairy
+    icon: GLOWSTONE_DUST
+    power: HEAL
+    hearts: 1.5
+    passives:
+    - slow_falling:0
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🪂 Queda lenta I'
+    - '&8 ▸ &a🍀 Sorte V'
+    - '&8 ▸ &a💨 Velocidade III'
+    - '&8 ▸ &a💖 Regeneração I'
+    - '&8 ▸ &a❤+ Vida aumentada em 4,0 (2 corações)'
+    desv: []
+  Horse:
+    name: Cavalo
+    color: '&7'
+    family: Horse
+    icon: SADDLE
+    power: DASH
+    hearts: 1
+    passives:
+    - speed:2
+    - jump_boost:2
+    vant:
+    - '&8 ▸ &a💨 Velocidade III'
+    - '&8 ▸ &a❤+ 2 corações extras'
+    desv: []
+  Unicorn:
+    name: Unicórnio
+    color: '&7'
+    family: Horse
+    icon: SADDLE
+    power: DASH
+    hearts: 2
+    passives:
+    - speed:2
+    - jump_boost:2
+    vant:
+    - '&8 ▸ &a💨 Velocidade III'
+    - '&8 ▸ &a❤+ 4 corações extras'
+    - '&8 ▸ &a⚔ Dano base extra'
+    desv: []
+  Pegasus:
+    name: Pégaso
+    color: '&7'
+    family: Horse
+    icon: SADDLE
+    power: DASH
+    hearts: 3
+    passives:
+    - speed:2
+    - jump_boost:2
+    vant:
+    - '&8 ▸ &a💨 Velocidade III'
+    - '&8 ▸ &a🦘 Pulo II'
+    - '&8 ▸ &a❤+ 4 corações extras'
+    - '&8 ▸ &a⚔ Dano base extra'
+    desv: []
+  LesserCyclopse:
+    name: Ciclope Menor
+    color: '&c'
+    family: LesserCyclopse
+    icon: ENDER_EYE
+    power: ROAR
+    hearts: 1.5
+    passives:
+    - strength:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a❤+ 2 corações extras'
+    desv:
+    - '&8 ▸ &c🐌 Lentidão I'
+    - '&8 ▸ &c🎲 Azar I'
+  Cyclopse:
+    name: Ciclope
+    color: '&c'
+    family: LesserCyclopse
+    icon: ENDER_EYE
+    power: ROAR
+    hearts: 3.0
+    passives:
+    - strength:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💪 Força III'
+    - '&8 ▸ &a❤+ 5 corações extras'
+    desv:
+    - '&8 ▸ &c🐌 Lentidão I'
+    - '&8 ▸ &c🎲 Azar I'
+  OneEyedLord:
+    name: Senhor de Um Olho
+    color: '&c'
+    family: LesserCyclopse
+    icon: ENDER_EYE
+    power: ROAR
+    hearts: 4.5
+    passives:
+    - strength:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a🍀 Sorte IV'
+    - '&8 ▸ &a💪 Força IV'
+    - '&8 ▸ &a❤+ 10 corações extras'
+    desv: []
+  GreenGoo:
+    name: Gosma Verde
+    color: '&2'
+    family: GreenGoo
+    icon: GREEN_DYE
+    power: HEAL
+    hearts: 1
+    passives:
+    - luck:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte I'
+    - '&8 ▸ &a🦘 Pulo I'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 1 coração'
+  LuckyGoo:
+    name: Gosma da Sorte
+    color: '&2'
+    family: GreenGoo
+    icon: GREEN_DYE
+    power: HEAL
+    hearts: 2
+    passives:
+    - luck:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte III'
+    - '&8 ▸ &a🦘 Pulo I'
+    desv: []
+  Lepricon:
+    name: Leprechaun
+    color: '&2'
+    family: GreenGoo
+    icon: GREEN_DYE
+    power: HEAL
+    hearts: 3
+    passives:
+    - luck:1
+    - jump_boost:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte IX'
+    - '&8 ▸ &a🏅 Herói da aldeia II'
+    - '&8 ▸ &a🦘 Pulo I'
+    desv: []
+  LesserYeti:
+    name: Yeti Menor
+    color: '&b'
+    family: LesserYeti
+    icon: SNOW_BLOCK
+    power: FROST
+    hearts: 1.5
+    passives:
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração II (em regiões frias)'
+    - '&8 ▸ &a💪 Força IV (em regiões frias)'
+    - '&8 ▸ &a💨 Velocidade II (em regiões frias)'
+    - '&8 ▸ &a🍀 Sorte II (em regiões frias)'
+    desv: []
+  Yeti:
+    name: Yeti
+    color: '&b'
+    family: LesserYeti
+    icon: SNOW_BLOCK
+    power: FROST
+    hearts: 3.0
+    passives:
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração III (em regiões frias)'
+    - '&8 ▸ &a💪 Força IV (em regiões frias)'
+    - '&8 ▸ &a💨 Velocidade II (em regiões frias)'
+    - '&8 ▸ &a🍀 Sorte III (em regiões frias)'
+    desv: []
+  GrandmasterYeti:
+    name: Yeti Mestre
+    color: '&b'
+    family: LesserYeti
+    icon: SNOW_BLOCK
+    power: FROST
+    hearts: 4.5
+    passives:
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração III'
+    - '&8 ▸ &a💪 Força IV'
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a🍀 Sorte III'
+    desv: []
+  LesserSnake:
+    name: Serpente Menor
+    color: '&9'
+    family: LesserSnake
+    icon: SPIDER_EYE
+    power: TOXIC
+    hearts: 0.5
+    passives:
+    - speed:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    desv: []
+  KingCobra:
+    name: Naja-Rei
+    color: '&9'
+    family: LesserSnake
+    icon: SPIDER_EYE
+    power: TOXIC
+    hearts: 1.0
+    passives:
+    - speed:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    desv: []
+  DivineSlither:
+    name: Rastejante Divino
+    color: '&9'
+    family: LesserSnake
+    icon: SPIDER_EYE
+    power: TOXIC
+    hearts: 1.5
+    passives:
+    - speed:1
+    - N:night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a💖 Regeneração II'
+    desv: []
+  Wraith:
+    name: Espectro
+    color: '&f'
+    family: Wraith
+    icon: GHAST_TEAR
+    power: STEALTH
+    hearts: 0.5
+    passives:
+    - N:invisibility:0
+    - N:speed:1
+    - night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    desv:
+    - '&8 ▸ &c⚔ Velocidade de ataque reduzida em 1'
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  Ghoul:
+    name: Ghoul
+    color: '&f'
+    family: Wraith
+    icon: GHAST_TEAR
+    power: STEALTH
+    hearts: 1.0
+    passives:
+    - N:invisibility:0
+    - N:speed:1
+    - night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a⚔ Velocidade de ataque +1'
+    desv: []
+  Reaper:
+    name: Ceifador
+    color: '&f'
+    family: Wraith
+    icon: GHAST_TEAR
+    power: STEALTH
+    hearts: 1.5
+    passives:
+    - N:invisibility:0
+    - N:speed:1
+    - night_vision:0
+    vant:
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a⚔ Velocidade de ataque +16 (aumenta 0,1 por nível)'
+    desv: []
+  LesserScaled:
+    name: Escamoso Menor
+    color: '&c'
+    family: LesserScaled
+    icon: FIRE_CHARGE
+    power: FIREBALL
+    hearts: 1
+    passives:
+    - fire_resistance:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a🔥 Resistência ao fogo I'
+    - '&8 ▸ &a💪 Força I'
+    desv: []
+  Wyvern:
+    name: Wyvern
+    color: '&c'
+    family: LesserScaled
+    icon: FIRE_CHARGE
+    power: FIREBALL
+    hearts: 2
+    passives:
+    - fire_resistance:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a🔥 Resistência ao fogo I'
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a⚔ Dano +0,1 por nível'
+    desv: []
+  Dragon:
+    name: Dragão
+    color: '&c'
+    family: LesserScaled
+    icon: FIRE_CHARGE
+    power: FIREBALL
+    hearts: 3
+    passives:
+    - fire_resistance:0
+    - resistance:0
+    vant:
+    - '&8 ▸ &a🔥 Resistência ao fogo I'
+    - '&8 ▸ &a💛 Absorção I'
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a❤+ 10 corações extras'
+    - '&8 ▸ &a⚔ Dano +0,2 por nível'
+    desv: []
+  BabyGriffin:
+    name: Grifo Filhote
+    color: '&9'
+    family: BabyGriffin
+    icon: PHANTOM_MEMBRANE
+    power: GUST
+    hearts: 1
+    passives:
+    - slow_falling:0
+    - speed:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte I'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  YoungGriffin:
+    name: Grifo Jovem
+    color: '&9'
+    family: BabyGriffin
+    icon: PHANTOM_MEMBRANE
+    power: GUST
+    hearts: 2
+    passives:
+    - slow_falling:0
+    - speed:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte II'
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a💨 Velocidade I'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  Griffin:
+    name: Grifo
+    color: '&9'
+    family: BabyGriffin
+    icon: PHANTOM_MEMBRANE
+    power: GUST
+    hearts: 3
+    passives:
+    - slow_falling:0
+    - speed:1
+    vant:
+    - '&8 ▸ &a🍀 Sorte II'
+    - '&8 ▸ &a💪 Força II'
+    - '&8 ▸ &a💨 Velocidade II'
+    - '&8 ▸ &a💛 Absorção II'
+    desv:
+    - '&8 ▸ &c❤- Vida reduzida em 2 corações'
+  Seed:
+    name: Semente
+    color: '&2'
+    family: Seed
+    icon: WHEAT_SEEDS
+    power: VINES
+    hearts: 1
+    passives:
+    - regeneration:0
+    - D:haste:0
+    vant: []
+    desv: []
+  Sprout:
+    name: Broto
+    color: '&2'
+    family: Seed
+    icon: WHEAT_SEEDS
+    power: VINES
+    hearts: 2
+    passives:
+    - regeneration:0
+    - D:haste:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração I (perto da água)'
+    desv: []
+  Dryad:
+    name: Dríade
+    color: '&2'
+    family: Seed
+    icon: WHEAT_SEEDS
+    power: VINES
+    hearts: 3
+    passives:
+    - regeneration:0
+    - D:haste:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração III'
+    desv: []
+  MutatedOrganism:
+    name: Organismo Mutante
+    color: '&6'
+    family: MutatedOrganism
+    icon: FERMENTED_SPIDER_EYE
+    power: TOXIC
+    hearts: 1
+    passives:
+    - strength:0
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a🏔 Resistência a repulsão I'
+    desv:
+    - '&8 ▸ &c🎲 Azar IV'
+  LesserChimera:
+    name: Quimera Menor
+    color: '&6'
+    family: MutatedOrganism
+    icon: FERMENTED_SPIDER_EYE
+    power: TOXIC
+    hearts: 2
+    passives:
+    - strength:0
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a🏔 Resistência a repulsão I'
+    - '&8 ▸ &a💨 Velocidade I'
+    desv: []
+  Chimera:
+    name: Quimera
+    color: '&6'
+    family: MutatedOrganism
+    icon: FERMENTED_SPIDER_EYE
+    power: TOXIC
+    hearts: 3
+    passives:
+    - strength:0
+    - regeneration:0
+    vant:
+    - '&8 ▸ &a🏔 Resistência a repulsão III'
+    - '&8 ▸ &a💨 Velocidade I'
+    - '&8 ▸ &a🛡️ Armadura X'
+    - '&8 ▸ &a💖 Regeneração I'
+    desv: []
+  Snowball:
+    name: Bola de Neve
+    color: '&f'
+    family: Snowball
+    icon: SNOWBALL
+    power: FROST
+    hearts: 1
+    passives:
+    - speed:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração I (nevando e em regiões frias)'
+    - '&8 ▸ &a🦘 Pulo II'
+    desv: []
+  SnowGolem:
+    name: Golem de Neve
+    color: '&f'
+    family: Snowball
+    icon: SNOWBALL
+    power: FROST
+    hearts: 2
+    passives:
+    - speed:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração I (nevando e em regiões frias)'
+    - '&8 ▸ &a🦘 Pulo II'
+    desv: []
+  ElderSnowGolem:
+    name: Golem de Neve Ancião
+    color: '&f'
+    family: Snowball
+    icon: SNOWBALL
+    power: FROST
+    hearts: 3
+    passives:
+    - speed:1
+    - resistance:0
+    vant:
+    - '&8 ▸ &a💖 Regeneração I'
+    - '&8 ▸ &a🦘 Pulo II'
+    desv: []
+  Solarians:
+    name: Solarianos
+    color: '&6'
+    family: Solarians
+    icon: GOLD_INGOT
+    power: LIGHTNING
+    hearts: 1
+    passives:
+    - D:strength:1
+    - D:regeneration:0
+    - fire_resistance:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💖 Regeneração I'
+    - '&8 ▸ &a&e☀ &a🦘 Pulo I'
+    desv:
+    - '&8 ▸ &c&b☾ &c🎲 Azar I'
+    - '&8 ▸ &c&b☾ &c🍴 Fome I'
+  Sunblades:
+    name: Lâminas do Sol
+    color: '&6'
+    family: Solarians
+    icon: GOLD_INGOT
+    power: LIGHTNING
+    hearts: 2
+    passives:
+    - D:strength:1
+    - D:regeneration:0
+    - fire_resistance:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💖 Regeneração II'
+    - '&8 ▸ &a&e☀ &a🦘 Pulo II'
+    - '&8 ▸ &a&e☀ &a🍖 Saturação II'
+    desv:
+    - '&8 ▸ &c&b☾ &c🎲 Azar I'
+  Luminarians:
+    name: Luminarianos
+    color: '&6'
+    family: Solarians
+    icon: GOLD_INGOT
+    power: LIGHTNING
+    hearts: 3
+    passives:
+    - D:strength:1
+    - D:regeneration:0
+    - fire_resistance:0
+    vant:
+    - '&8 ▸ &a&e☀ &a💖 Regeneração III'
+    - '&8 ▸ &a&e☀ &a🦘 Pulo I'
+    - '&8 ▸ &a&e☀ &a🍖 Saturação II'
+    - '&8 ▸ &a&b☾ &a🍖 Saturação I'
+    desv: []

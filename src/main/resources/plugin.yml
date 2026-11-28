@@ -1,0 +1,16 @@
+name: VoidRaces
+version: 1.0.0
+main: me.oivoid.voidraces.VoidRaces
+api-version: '1.21'
+author: oiVoid
+description: Sistema de raças com evolução por menu e poderes - criado por oiVoid
+commands:
+  raca:
+    description: Abre o menu de raças e evolução
+    aliases: [evoluir, evo, racas]
+  voidraces:
+    description: Administração do VoidRaces
+    aliases: [vr]
+permissions:
+  voidraces.admin:
+    default: op

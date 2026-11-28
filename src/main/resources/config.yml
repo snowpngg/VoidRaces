@@ -1,0 +1,26 @@
+# VoidRaces - criado por oiVoid
+prefixo: '&8[&d✦ VoidRaces&8] &7'
+abrir_menu_ao_entrar: true
+anunciar_evolucao: true
+evolucao:
+  nivel_minimo: 30          # nível exigido = nivel_minimo x tier atual
+  custo: 100                # essência = custo x tier atual
+  cooldown_minutos: 10
+  custo_transmutacao: 500
+  bonus_descoberta: 50
+niveis:
+  maximo: 100
+  xp_mob: 5
+  xp_boss: 60
+  xp_jogador: 25
+  xp_por_minuto: 2
+essencia:
+  chance_mob: 60            # % de chance de dropar essência ao matar mob
+  drop_min: 1
+  drop_max: 3
+  drop_jogador: 5
+  diaria: 50
+poderes:
+  somente_mao_vazia: false
+  cooldown_base: 24         # segundos (reduz 4s por tier)
+  cooldown_minimo: 6
